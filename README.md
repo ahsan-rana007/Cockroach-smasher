@@ -1,3 +1,5 @@
+
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Cockroach-smasher/)**
 Bug Smash
 
 Bug Smash is a casual arcade game where players tap insects to squash them before they escape. It's easy to learn, but different bugs behave differently, so quick reactions and careful tapping both matter.
